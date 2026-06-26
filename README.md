@@ -117,5 +117,14 @@ https://github.com/ahal-v/SaveBite-Food-Waste-Management-System
 - Improve DSA & Problem Solving Skills
 
 ---
+## 🚀 Academic Projects
+
+### RFID-Based Smart Shop Management System
+- Developed an RFID-enabled smart shopping cart for automatic product detection and billing.
+- Used Arduino Nano and RC522 RFID Reader.
+- Built an Android application for real-time bill generation.
+- Automated checkout process to reduce waiting time.
+
+**Tech Stack:** Arduino, C/C++, RFID, Android, MySQL
 
 ### ⭐ Thanks for visiting my profile!
