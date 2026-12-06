@@ -1,102 +1,163 @@
+
 <h1 align="center">Hi 👋, I'm Ahal V</h1>
-<h3 align="center">B.Tech Information Technology Student | Full Stack Developer</h3>
+
+<h3 align="center">
+  B.Tech Information Technology Student | MERN Stack Developer | Full Stack Developer
+</h3>
 
 <p align="center">
-  <a href="https://github.com/ahal-v">
-    <img src="https://komarev.com/ghpvc/?username=ahal-v&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=ahal-v&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-🎓 B.Tech Information Technology Student
+🎓 Final-year B.Tech Information Technology Student at College of Engineering Thalassery.
 
-💻 Passionate about Full Stack Development
+💻 Full Stack Developer passionate about building real-world web applications.
 
-🌱 Currently learning MERN Stack & Advanced Backend Development
+🏢 Completed a MERN Stack Developer Internship at Daxis, Cyberpark, Calicut.
 
-🔥 Building real-world web applications using Flask, Python & MySQL
+🌱 Interested in Advanced Backend Development, REST APIs and Software Engineering.
 
-⚡ Interested in Software Engineering and Problem Solving
+🔥 Experienced in developing applications using React, Node.js, Express.js, MongoDB, Python and Flask.
 
-📫 Reach me at **ahalv30@gmail.com**
+⚡ Interested in Problem Solving, DSA and learning new technologies.
+
+📫 Reach me at: **ahalv30@gmail.com**
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/ahalv/" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-
-<a href="https://github.com/ahal-v" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
-</a>
+  <a href="https://www.linkedin.com/in/ahalv/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+  </a>
+  <a href="https://github.com/ahal-v" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="40" />
+  </a>
 </p>
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Languages & Technologies
 
-<p align="left">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://skillicons.dev/icons?i=java" />
-<img src="https://skillicons.dev/icons?i=javascript" />
-<img src="https://skillicons.dev/icons?i=html" />
-<img src="https://skillicons.dev/icons?i=css" />
-<img src="https://skillicons.dev/icons?i=bootstrap" />
-<img src="https://skillicons.dev/icons?i=flask" />
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://skillicons.dev/icons?i=git" />
-<img src="https://skillicons.dev/icons?i=github" />
-<img src="https://skillicons.dev/icons?i=vscode" />
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,python,c,cpp,java" />
+</p>
 
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
 </p>
 
 ---
 
-## 📌 Featured Project
+## 💼 Internship Experience
 
-### 🍽️ SaveBite – Food Waste Management System
+### MERN Stack Developer Intern
+**Daxis – Cyberpark, Calicut**
 
-A Food Waste Management System developed to reduce food wastage by connecting restaurants with customers.
+- Completed a MERN Stack Developer internship.
+- Worked with MongoDB, Express.js, React and Node.js.
+- Developed Travlla, a travel and tour website.
+- Gained practical experience in full-stack web development.
 
-### Features
+---
 
-- User Registration & Login
+## 🚀 Featured Projects
+
+### ✈️ 1. Travlla – Travel & Tour Website
+
+A travel and tour website developed during my MERN Stack internship.
+
+**Features:**
+- Travel and tour package management
+- Responsive user interface
+- React-based frontend
+- Reusable components
+
+**Tech Stack:** React, Vite, React Bootstrap
+
+🔗 [View Repository](https://github.com/ahal-v/travlla)
+
+---
+
+### 🍽️ 2. SaveBite – Food Waste Management System
+
+A web application connecting restaurants with customers to reduce food wastage.
+
+**Features:**
+- User Registration and Login
 - Restaurant Registration
-- Food Listing
-- Browse Available Food
+- Food Listing and Browsing
 - Food Booking
-- Owner Dashboard
+- Admin Dashboard
 - Restaurant Dashboard
 
-### Tech Stack
+**Tech Stack:** Python, Flask, MySQL, HTML, CSS, JavaScript, Bootstrap
 
-- Python (Flask)
-- MySQL
-- HTML
-- CSS
-- Bootstrap
-- JavaScript
-
-🔗 Repository:
-https://github.com/ahal-v/SaveBite-Food-Waste-Management-System
+🔗 [View Repository](https://github.com/ahal-v/SaveBite-Food-Waste-Management-System)
 
 ---
 
-## 📊 GitHub Stats
+### 🏙️ 3. CivicPulse – Smart Municipal Infrastructure Monitoring System
+
+A smart web and IoT platform designed to monitor municipal infrastructure and manage citizen complaints.
+
+**Features:**
+- AI-based complaint prioritization
+- Real-time monitoring and alerts
+- Complaint Management
+- Department Operations
+- Admin Dashboard
+
+**Tech Stack:** React, FastAPI, PostgreSQL, LoRa Sensors
+
+---
+
+### 🛒 4. RFID-Based Smart Shop Management System
+
+An RFID-enabled smart shopping system for automated product detection and billing.
+
+**Features:**
+- Automatic product detection
+- RFID-based billing
+- Android application integration
+- Inventory tracking
+
+**Tech Stack:** Arduino, C/C++, RFID, Android, MySQL
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ahal-v&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahal-v&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ahal-v&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahal-v&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 ---
@@ -104,27 +165,24 @@ https://github.com/ahal-v/SaveBite-Food-Waste-Management-System
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=ahal-v&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=ahal-v&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ## 🎯 Current Goals
 
-- Learn MERN Stack
-- Build More Full Stack Projects
-- Contribute to Open Source
-- Improve DSA & Problem Solving Skills
+- Improve Advanced MERN Stack Development Skills
+- Build and Deploy Full Stack Applications
+- Strengthen Backend Development and API Design
+- Improve Data Structures and Algorithms
+- Practice Problem Solving
+- Contribute to Open Source Projects
 
 ---
-## 🚀 Academic Projects
 
-### RFID-Based Smart Shop Management System
-- Developed an RFID-enabled smart shopping cart for automatic product detection and billing.
-- Used Arduino Nano and RC522 RFID Reader.
-- Built an Android application for real-time bill generation.
-- Automated checkout process to reduce waiting time.
-
-**Tech Stack:** Arduino, C/C++, RFID, Android, MySQL
-
-### ⭐ Thanks for visiting my profile!
+<p align="center">
+  ⭐ Thanks for visiting my profile! 
+  <br/>
+  Feel free to explore my repositories and connect with me.
+</p>
